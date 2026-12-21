@@ -1,0 +1,8 @@
+Run 2026-12-21 (about 25 minutes, one CPU thread): python screen/search_kazakhstan_common_seeds.py
+No line starting with HIT was printed; the run printed only:
+done
+Positive control, 2026-12-21: python screen/search_kazakhstan_common_seeds.py Dataset_1_Shanghai.csv 42
+HIT legacy 42 Q5 0
+HIT legacy 42 Q9 2633
+HIT legacy 42 Q6 1237
+done

@@ -1,0 +1,7 @@
+figure,group,scale,file,file_reproduced_by_replay,file_mean,file_ci_low,file_ci_high,figure_mean,figure_ci_low,figure_ci_high,max_abs_diff
+3,Shanghai,PET,Dataset_1_Shanghai.csv,yes,3.5141,3.4683,3.5600,3.5131,3.4627,3.5635,0.0055
+3,Kazakhstan,PET,Dataset_2_Kazakhstan.csv,no,3.3785,3.3264,3.4305,3.3774,3.3270,3.4278,0.0028
+3,Shanghai,IM,Dataset_1_Shanghai.csv,yes,3.5643,3.5152,3.6134,3.5645,3.5121,3.6129,0.0031
+3,Kazakhstan,IM,Dataset_2_Kazakhstan.csv,no,3.5190,3.4712,3.5668,3.5193,3.4689,3.5697,0.0028
+3,Shanghai,LE,Dataset_1_Shanghai.csv,yes,3.6324,3.5866,3.6783,3.6314,3.5820,3.6828,0.0046
+3,Kazakhstan,LE,Dataset_2_Kazakhstan.csv,no,3.6143,3.5668,3.6618,3.6139,3.5635,3.6643,0.0033
